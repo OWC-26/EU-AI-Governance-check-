@@ -1,10 +1,10 @@
 # EU-AI-Governance-check-
 
-A reusable compliance check for every new app I build: it classifies each AI feature under the EU AI Act (Regulation (EU) 2024/1689, as amended by the Digital Omnibus on AI, July 2026) and turns the result into a build checklist.
+A reusable compliance check for every new app you build: it classifies each AI feature under the EU AI Act (Regulation (EU) 2024/1689, as amended by the Digital Omnibus on AI, July 2026) and turns the result into a build checklist.
 
-It works as a Claude skill, so Claude runs the check for me while I design and build. It also works by hand, using the assessment template.
+It works as a Claude skill, so Claude runs the check for you while you design and build. It also works by hand, using the assessment template.
 
-> This is guidance for builders, not legal advice. Anything that comes out as **Prohibited** or **High-risk** goes to a lawyer before launch.
+> This is guidance for builders, not legal advice. Anything that comes out as **Prohibited** or **High-risk** should go to a lawyer before launch.
 
 ## What's in here
 
